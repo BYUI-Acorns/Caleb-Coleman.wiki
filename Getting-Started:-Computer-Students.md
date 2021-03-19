@@ -1,5 +1,7 @@
 # Getting the Software
+
 ## VSCode
+
 For this walkthrough we will be setting up Git on VS Code. You can download a copy for your OS from their main page [here](https://code.visualstudio.com/). You might want to watch a video or two about VS Code to familiarize yourself it's interface.
 
 After you have VS Code installed, start it and wait for it to open.
@@ -28,6 +30,7 @@ Next type "Live Server" and install that one also.
 Note: there are a lot of helpful extensions feel free to add what you want.
 
 ## XAMPP
+
 XAMPP is probably the greatest application ever! Download the correct installer for your computer [here](https://www.apachefriends.org/index.html). I recommend you install XAMPP to the root directory. For Windows it is "C:/", and Mac/Linux is "/". Keep everything the default during the installation process. After XAMPP is installed start it up. It should look like this.
 
 ![XAMPP main](https://i.postimg.cc/6QbMQcpx/xampp-main.png)
@@ -41,6 +44,7 @@ Download the correct version for your computer [here](https://git-scm.com/downlo
 When you are installing Git take note of where it gets installed to, you might need this info to fix an error.
 
 ### Windows
+
 Open a new PowerShell/Command Prompt, type "git --version", and hit enter.
 You should see something like this
 
@@ -54,7 +58,9 @@ You should see something like this
 
 
 #Configureing Software
+
 ##Git
+
 Open XAMPP and click the Explorer button.
 
 ![xampp-explorer](https://i.postimg.cc/XvwxYyxB/xampp-explorer.png)
@@ -96,6 +102,7 @@ VSCode will then create the new branch and select it as the working branch.
 You are now all set up with Git. Using Git will be covered later on.
 
 ## XAMPP
+
 Configuring XAMPP will be a little more complicated but I will walk you through it.
 
 **Note: This next part is for back end but front end should still do it to make sure everything works**
