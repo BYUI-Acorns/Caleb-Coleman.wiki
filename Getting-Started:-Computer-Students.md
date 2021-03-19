@@ -115,14 +115,17 @@ When both are stopped click the "config" button next to "MySQL", and select "my.
 (Note: If you get a blank file it means XAMPP doesn't have permission to read/write that file.)
 
 The file that opens should look like this, although yours might not have the colorful text:
+
 ![my-ini](https://i.postimg.cc/rwDCsyST/my-ini.png)
 
 Look for a line that says "datadir="path/to/file""
+
 ![my-ini-before](https://i.postimg.cc/pXXBNJrp/my-ini-line-before.png)
 
 *The picture was taken from a Windows machine, if you are using a Mac the path might look different.*
 
-You want to change the path to your "database" folder in htdocs.
+You want to change the path to your "databases" folder in htdocs.
+
 ![my-ini-done](https://i.postimg.cc/kX1v7RRw/my-ini-line-done.png)
 
 Save this file and close the text editor.
@@ -134,6 +137,7 @@ A page will open in you browser called "phpMyAdmin".
 phpMyAdmin is a database management tool.
 
 If everything worked, on the left hand side you should see a list of databases. Make sure there is a database called "wordpress" listed.
+
 ![phpma](https://i.postimg.cc/xT5N2wh2/phpma.png)
 
 Congratulations! You are now all set up.
