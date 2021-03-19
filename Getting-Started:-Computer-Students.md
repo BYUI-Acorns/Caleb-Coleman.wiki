@@ -122,7 +122,7 @@ Look for a line that says "datadir="path/to/file""
 
 *The picture was taken from a Windows machine, if you are using a Mac the path might look different.*
 
-You want to change the path to your "htdocs" folder.
+You want to change the path to your "database" folder in htdocs.
 ![my-ini-done](https://i.postimg.cc/kX1v7RRw/my-ini-line-done.png)
 
 Save this file and close the text editor.
